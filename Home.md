@@ -1,6 +1,7 @@
 Welcome to the collatzProof_DivSeq wiki!  
   
-![img](img/divSeq_logic.jpg "タイトル")  
+テスト  
+![img](img/divSeq_logic.jpg "画像表示のテスト")  
   
   
   
