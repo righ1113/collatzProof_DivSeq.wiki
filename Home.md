@@ -1,6 +1,6 @@
-Welcome to the collatzProof_DivSeq wiki!  
+## Welcome to the collatzProof_DivSeq wiki!  
   
-テスト  
+## テスト  
 ![img](img/divSeq_logic.jpg "画像表示のテスト")  
   
 ## 目次
@@ -13,7 +13,7 @@ Welcome to the collatzProof_DivSeq wiki!
 		- star変換
 		- 全ての3の倍数の奇数は、完全割数列で表わされる
 - 第2部　レベル0のallDivSeqは、全て有限項
-	- chapter3　拡張完全割数列
+	- [chapter3　拡張完全割数列](chapter3　拡張完全割数列)
 	- chapter4　allDivSeq
 		- レベル
 		- allDivSeq
