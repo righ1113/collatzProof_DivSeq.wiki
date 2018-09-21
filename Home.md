@@ -15,7 +15,7 @@
 	- chapter4　allDivSeq
 		- レベル
 		- allDivSeq
-	- chapter5　無限降下法
+	- [chapter5　無限降下法](chapter5　無限降下法)
 	- chapter6　レベルを下げる関数
 		- = Falseの場合
 		- = Trueの場合
@@ -27,6 +27,8 @@ ___
 .  
 ## 証明のラフスケッチ
 ![img](img/divSeq_logic2.jpg "証明のラフスケッチ")  
+.  
+.  
 
 
 
