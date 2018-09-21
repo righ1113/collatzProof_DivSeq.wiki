@@ -3,6 +3,30 @@ Welcome to the collatzProof_DivSeq wiki!
 テスト  
 ![img](img/divSeq_logic.jpg "画像表示のテスト")  
   
+## 目次
+- 第1部　全ての3の倍数の奇数は、完全割数列で表わされる
+	- chapter1　はじめに
+		- コラッツ予想
+		- 割数列と完全割数列
+		- 3の倍数の奇数だけ調べれば良い
+	- chapter2　star変換
+		- star変換
+		- 全ての3の倍数の奇数は、完全割数列で表わされる
+- 第2部　レベル0のallDivSeqは、全て有限項
+	- chapter3　拡張完全割数列
+	- chapter4　allDivSeq
+		- レベル
+		- allDivSeq
+	- chapter5　無限降下法
+	- chapter6　レベルを下げる関数
+		- = Falseの場合
+		- = Trueの場合
+	- chapter7　最終的な証明
+- 第3部　Idrisによる証明の形式化
+	- chapter8　？
+___
+
+  
   
   
   
