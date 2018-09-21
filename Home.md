@@ -1,8 +1,9 @@
-## Welcome to the collatzProof_DivSeq wiki!  
-  
-## テスト  
-![img](img/divSeq_logic.jpg "画像表示のテスト")  
-  
+## Welcome to the collatzProof_DivSeq wiki!
+.  
+.  
+## 証明のラフスケッチ
+![img](img/divSeq_logic2.jpg "証明のラフスケッチ")
+
 ## 目次
 - 第1部　全ての3の倍数の奇数は、完全割数列で表わされる
 	- chapter1　はじめに
@@ -26,8 +27,8 @@
 	- chapter8　？
 ___
 
-  
-  
-  
-  
-  
+
+
+
+
+
