@@ -1,10 +1,6 @@
 ## Welcome to the collatzProof_DivSeq wiki!
 .  
 .  
-## 証明のラフスケッチ
-![img](img/divSeq_logic2.jpg "証明のラフスケッチ")  
-.  
-.  
 ## 目次
 - 第1部　全ての3の倍数の奇数は、完全割数列で表わされる
 	- chapter1　はじめに
@@ -27,6 +23,11 @@
 - 第3部　Idrisによる証明の形式化
 	- chapter8　？
 ___
+.  
+.  
+## 証明のラフスケッチ
+![img](img/divSeq_logic2.jpg "証明のラフスケッチ")  
+
 
 
 
