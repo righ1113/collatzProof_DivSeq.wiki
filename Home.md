@@ -12,7 +12,7 @@
 		- 全ての3の倍数の奇数は、完全割数列で表わされる
 - 第2部　レベル0のallDivSeqは、全て有限項
 	- [chapter3　拡張完全割数列](chapter3　拡張完全割数列)
-	- chapter4　allDivSeq
+	- [chapter4　allDivSeq](chapter4　allDivSeq)
 		- レベル
 		- allDivSeq
 	- [chapter5　無限降下法](chapter5　無限降下法)
