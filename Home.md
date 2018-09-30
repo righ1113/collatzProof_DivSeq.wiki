@@ -17,8 +17,8 @@
 		- allDivSeq
 	- [chapter5　無限降下法](chapter5　無限降下法)
 	- [chapter6　レベルを下げる関数](chapter6　レベルを下げる関数)
-		- = Falseの場合
-		- = Trueの場合
+		- Falseの場合
+		- Trueの場合
 	- chapter7　最終的な証明
 - 第3部　Idrisによる証明の形式化
 	- chapter8　？
