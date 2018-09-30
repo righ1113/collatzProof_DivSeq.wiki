@@ -9,7 +9,7 @@ P n lv = any unLimited $ allDivSeq (n+n+n) lv = True
 postulate infiniteDescent :
   ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
     -> any unLimited $ allDivSeq Z 2 = False
-      -> any unLimited $ allDivSeq n 2 = False
+      -> any unLimited $ allDivSeq (n+n+n) 2 = False
 
 ```
 
@@ -57,4 +57,19 @@ ___
 これは、実際にプログラムで計算できるので、実行して確認しました。  
 ProofColDivSeqBaseLog0.txtを参照してください。  
 
+## 詰め
+`any unLimited $ allDivSeq (n+n+n) 2 = False`が言えたので、後はこれのレベルを0まで下げて、完成です。
+```idris
+
+allDivSeqInfFalse' : any unLimited (allDivSeq (n+n+n) 2) = False
+allDivSeqInfFalse' = infiniteDescent unifi base0
+
+-- 最終的な定理
+allDivSeqInfFalse : (n:Nat)
+  -> any unLimited (allDivSeq (n+n+n) 0) = False
+allDivSeqInfFalse n = lvDown2 n 1 $ lvDown2 n 2 allDivSeqInfFalse'
+
+```
+.  
+.  
 
