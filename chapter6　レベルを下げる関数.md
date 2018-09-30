@@ -56,7 +56,7 @@ ProofColDivSeqLvDown.idrより
 　　　　　　　　　　　　　　　　　　　　　　　だからallDivSeqC x (pred lv)にも無限項は存在する！
 ```
 lvDown'の定義中に、lvDown'を使うのです。  
-引数がlvから（S lv）になって1段下がっているので、1段上のlvDown'を使う事が許されます。  
+引数がlvからZ, (S lv)になって1段下がっているので、1段上のlvDown'を使う事が許されます。  
 AgdaやIdrisでは基本のテクニックです。  
 .  
 .  
