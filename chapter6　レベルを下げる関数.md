@@ -7,7 +7,7 @@ lvDown2 : (n, lv:Nat)
     -> any unLimited (allDivSeq (n+n+n) (pred lv)) = False -- predは-1する関数
 ```
 lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良いです。  
-lv=S lvの場合は、allDivSeqの定義より、  
+lv=(S lv)の場合は、allDivSeqの定義より、  
 ```idris
   allDivSeq x (S lv) = allDivSeq x lv　 ┓――――――――――――――――――――→ allDivSeq x lv
                     ++ allDivSeqA x lv　┃　　　　　　　　　　　　　　ロ　レベルが一つ下がったallDivSeqにも無限項は無い
