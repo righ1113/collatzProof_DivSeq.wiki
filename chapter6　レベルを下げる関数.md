@@ -32,7 +32,7 @@ ProofColDivSeqLvDown.idrより
 ・lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良いです。  
 ・lv=(S lv)の場合は、allDivSeqの定義より、  
   
-(A)allDivSeq x lvに無限項があった場合  
+### (A)allDivSeq x lvに無限項があった場合  
 ```idris
   allDivSeq x (S lv) = allDivSeq x lv　 ★――――――――――――――――――――→ ★　allDivSeq x lv
                     ++ allDivSeqA x lv　　　　　　　　　　　レベルが一つ下がったallDivSeqにも★無限項はある
@@ -43,7 +43,7 @@ ProofColDivSeqLvDown.idrより
                     ++ allDivSeqF x lv
                     ++ allDivSeqG x lv
 ```
-(B)それ以外（例えばallDivSeqDに無限項があった場合）
+### (B)それ以外（例えばallDivSeqDに無限項があった場合）
 ```idris
   allDivSeq x (S lv) = allDivSeq x lv　　　　　　allDivSeq x lv = allDivSeq x (pred lv)
                     ++ allDivSeqA x lv                        ++ allDivSeqA x (pred lv)
