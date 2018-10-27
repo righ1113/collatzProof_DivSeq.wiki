@@ -7,7 +7,7 @@
 		- コラッツ予想
 		- 割数列と完全割数列
 		- 3の倍数の奇数だけ調べれば良い
-	- chapter2　star変換
+	- [chapter2　star変換](chapter2　star変換)
 		- star変換
 		- 全ての3の倍数の奇数は、完全割数列で表わされる
 - 第2部　レベル0のallDivSeqは、全て有限項　（これが言えればコラッツ予想も真）
@@ -20,8 +20,6 @@
 		- Falseの場合
 		- Trueの場合
 	- [chapter7　最終的な証明](chapter7　最終的な証明)
-- 第3部　Idrisによる証明の形式化
-	- chapter8　？
 ___
 .  
 .  
