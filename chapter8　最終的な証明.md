@@ -15,6 +15,7 @@ postulate infiniteDescent :
 
 ## 十分条件1つ目
 レベル2の、1以上のコラッツ値cに無限項の割数列があるならば、それより小さいc'にも、無限項の割数列が存在する、です。
+### 定理8-1
 ```idris
   ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
 ```
@@ -51,6 +52,7 @@ ___
 
 ## 十分条件2つ目
 レベル2の、コラッツ値0の割数列は、全て有限項です。
+### 定理8-2
 ```idris
     any unLimited $ allDivSeq Z 2 = False
 ```
@@ -60,7 +62,7 @@ ___
 ## 詰め
 `any unLimited $ allDivSeq (n+n+n) 2 = False`が言えたので、後はこれのレベルを0まで下げて、完成です。
 
-### 定理8-1
+### 定理8-3
 ```idris
 
 allDivSeqInfFalse' : any unLimited (allDivSeq (n+n+n) 2) = False
