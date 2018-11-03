@@ -59,6 +59,8 @@ ___
 
 ## 詰め
 `any unLimited $ allDivSeq (n+n+n) 2 = False`が言えたので、後はこれのレベルを0まで下げて、完成です。
+
+### 定理8-1
 ```idris
 
 allDivSeqInfFalse' : any unLimited (allDivSeq (n+n+n) 2) = False
