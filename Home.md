@@ -12,14 +12,15 @@
 		- 全ての3の倍数の奇数は、完全割数列で表わされる
 - 第2部　レベル0のallDivSeqは、全て有限項　（これが言えればコラッツ予想も真）
 	- [chapter3　拡張完全割数列](chapter3　拡張完全割数列)
-	- [chapter4　allDivSeq](chapter4　allDivSeq)
+	- [chapter4　拡張コラッツ予想](chapter4　拡張コラッツ予想)
+	- [chapter5　allDivSeq](chapter5　allDivSeq)
 		- レベル
 		- allDivSeq
-	- [chapter5　無限降下法](chapter5　無限降下法)
-	- [chapter6　レベルを下げる関数](chapter6　レベルを下げる関数)
+	- [chapter6　無限降下法](chapter6　無限降下法)
+	- [chapter7　レベルを下げる関数](chapter7　レベルを下げる関数)
 		- Falseの場合
 		- Trueの場合
-	- [chapter7　最終的な証明](chapter7　最終的な証明)
+	- [chapter8　最終的な証明](chapter8　最終的な証明)
 ___
 .  
 .  
