@@ -17,7 +17,7 @@
 ・3回star変換したものを、4回拡張コラッツ操作すると、αに戻る  
 ```
 
-* 1つのパターン  
+* 例　1つのパターン  
 x=9t+3 [3, *,...]  
 を1回コラッツ操作すると、(3(9t+3)+1)/8 = (27t+10)/8 になります。  
 xに A[6,-4] y=(4/3)x-7 でstar変換すると  
@@ -26,7 +26,8 @@ xに A[6,-4] y=(4/3)x-7 でstar変換すると
 拡張コラッツ操作2回目で (3((9t-2)/2^4)+1)2  
 　= (27t+10)/8 になって二つは一致します。  
 * 全パターン  
-（star変換A, B, C, D, E, F）×（star変換1回, 2回, 3回）×（割数列の初項3, 2, 1）　の　通り
+（star変換A, B, C, D, E, F）×（star変換1回, 2回, 3回）×（割数列の初項4, 3, 2, 1）　の1032通り  
+Egisonで確認しました。[ProofColDivSeqExtension.egi](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/ProofColDivSeqExtension.egi)を参照してください。
 
 ### 定理4-2
 ```idris
