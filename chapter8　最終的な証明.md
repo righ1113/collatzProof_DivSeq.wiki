@@ -22,7 +22,7 @@ postulate infiniteDescent :
 コラッツ値がcである無限項の割数列を仮定して、コラッツ値が小さくなるようなstar変換を施します。  
 （star変換を施しても、割数列の無限性は変わりません）  
 このときレベルが変わるので、レベルを下げる関数を使って、レベルを2に統一します。  
-[img](img/divSeq_LvDown.jpg "レベルを下げる")  
+![img](img/divSeq_LvDown.jpg "レベルを下げる")  
 .  
 .  
 場合分けで証明します。  
