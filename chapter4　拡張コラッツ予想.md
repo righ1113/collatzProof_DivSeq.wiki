@@ -27,7 +27,7 @@ xに A[6,-4] y=(4/3)x-7 でstar変換すると
 　= (27t+10)/8 になって二つは一致します。  
 * 全パターン  
 （star変換A, B, C, D, E, F）×（star変換1回, 2回, 3回）×（割数列の初項4, 3, 2, 1）　の1032通り  
-Egisonで確認しました。[ProofColDivSeqExtension.egi](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/ProofColDivSeqExtension.egi)を参照してください。
+Egisonで確認しました。[Extension.egi](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/Extension.egi)を参照してください。
 
 ### 定理4-2
 ```idris
