@@ -60,7 +60,7 @@ ___
     any unLimited $ allDivSeq Z 2 = False
 ```
 これは、実際にプログラムで計算できるので、実行して確認しました。  
-[ProofColDivSeqBaseLog0.txt](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/ProofColDivSeqBaseLog0.txt)を参照してください。  
+[BaseLog0.txt](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/BaseLog0.txt)を参照してください。  
 
 ## 詰め
 `any unLimited $ allDivSeq (n+n+n) 2 = False`が言えたので、後はこれのレベルを0まで下げて、完成です。
