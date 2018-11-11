@@ -10,7 +10,7 @@
 	- [chapter2　star変換](chapter2　star変換)
 		- star変換
 		- 全ての3の倍数の奇数は、完全割数列で表わされる
-- 第2部　レベル0のallDivSeqは、全て有限項　（これが言えればコラッツ予想も真）
+- 第2部　レベル0のallDivSeqは、全て有限項
 	- [chapter3　拡張完全割数列](chapter3　拡張完全割数列)
 	- [chapter4　拡張コラッツ予想](chapter4　拡張コラッツ予想)
 	- [chapter5　allDivSeq](chapter5　allDivSeq)
@@ -20,7 +20,10 @@
 	- [chapter7　レベルを下げる関数](chapter7　レベルを下げる関数)
 		- Falseの場合
 		- Trueの場合
-	- [chapter8　最終的な証明](chapter8　最終的な証明)
+	- [chapter8　レベル0のallDivSeqは、全て有限項](chapter8　レベル0のallDivSeqは、全て有限項)
+- 第3部　Idrisによる証明の形式化
+	- chapter9　各ファイルの説明
+	- chapter10　postulateな命題の、手での証明
 ___
 .  
 .  
