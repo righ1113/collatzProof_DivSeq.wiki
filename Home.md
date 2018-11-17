@@ -22,7 +22,7 @@
 		- Trueの場合
 	- [chapter8　レベル0のallDivSeqは、全て有限項](chapter8　レベル0のallDivSeqは、全て有限項)
 - 第3部　Idrisによる証明の形式化
-	- chapter9　各ファイルの説明
+	- [chapter9　各ファイルの説明](chapter9　各ファイルの説明)
 	- chapter10　postulateな命題の、手での証明
 ___
 .  
