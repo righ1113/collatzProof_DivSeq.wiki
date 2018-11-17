@@ -1,3 +1,8 @@
+# image
+![画像](img/divSeq_allFiles.jpg "全体像")  
+.  
+.  
+
 # other
 ## BaseLog0.txt
 * 　  
