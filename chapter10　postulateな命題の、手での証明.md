@@ -26,7 +26,7 @@ InfiniteDescent.thyで証明したからOK
 ProofColDivSeqLvDown.idrでlvDown'を証明したからOK  
 # from sub0xxxxx
 ## postulate b18x3To3x'
-[chapter8](chapter8　レベル0のallDivSeqは、全て有限項)の「十分条件1つ目」の表よりOK  
+[chapter08](chapter08　レベル0のallDivSeqは、全て有限項)の「十分条件1つ目」の表よりOK  
 以下14個も同様。  
 # from ProofColDivSeqMain
 ## postulate aDSFalse
