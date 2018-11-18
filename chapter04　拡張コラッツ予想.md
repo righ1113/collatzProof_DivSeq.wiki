@@ -42,4 +42,4 @@ Egisonで確認しました。[Extension.egi](https://github.com/righ1113/collat
 .  
 .  
 ## 方針
-chapter5~8で、拡張コラッツ予想を証明します。  
+chapter05~08で、拡張コラッツ予想を証明します。  
