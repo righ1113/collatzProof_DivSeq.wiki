@@ -84,9 +84,7 @@ postulate unfold0 : (x:Nat) -> (myAny (\t => not (limited t)) $ allDivSeq x 0 = 
 ```idris
 postulate lvDown : (n, lv:Nat) -> P n lv -> P n (pred lv)
 ```
-ProofColDivSeqLvDown.idrでlvDown'と  
-ProofColDivSeqMain.idrでlvDown2  
-を証明したからOK  
+ProofColDivSeqLvDown.idrでlvDown'を証明したからOK  
 
 # from sub0xxxxx
 ## postulate b18x3To3x'
