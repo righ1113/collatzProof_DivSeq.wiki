@@ -79,11 +79,15 @@ postulate unfold0 : (x:Nat) -> (myAny (\t => not (limited t)) $ allDivSeq x 0 = 
 ```
 関数allDivSeq x 0を展開している。  
 前方を削っても、割数列の無限性に影響を与えないからOK  
+
 ## postulate lvDown
 ```idris
 postulate lvDown : (n, lv:Nat) -> P n lv -> P n (pred lv)
 ```
-ProofColDivSeqLvDown.idrでlvDown'を証明したからOK  
+ProofColDivSeqLvDown.idrでlvDown'と  
+ProofColDivSeqMain.idrでlvDown2  
+を証明したからOK  
+
 # from sub0xxxxx
 ## postulate b18x3To3x'
 ```idris
