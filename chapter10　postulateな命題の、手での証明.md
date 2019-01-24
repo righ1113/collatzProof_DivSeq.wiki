@@ -1,6 +1,20 @@
 .  
 .  
 # from ProofColDivSeqBase
+
+## postulate unLimited
+```idris
+namespace p
+  postulate unLimited : Maybe (CoList Integer) -> Bool
+{--
+  unLimited Nothing          = False
+  unLimited (Just [])        = False
+  unLimited (Just (_ :: xs)) = unLimited (Just xs)
+--}
+```
+（CoListが無限項か計る関数）  
+部分関数にすれば定義できるので問題ない  
+
 ## postulate infiniteDescent
 ```idris
 postulate infiniteDescent :
