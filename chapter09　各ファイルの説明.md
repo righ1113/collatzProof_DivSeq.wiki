@@ -45,7 +45,8 @@ Isabelleを使っています。
 
 ## ProofColDivSeqPostulate.idr
 * 　  
-postulateな命題36個を置いています。  
+postulateな命題37個を置いています。  
+
 ## Sub01...~Sub15....idr(s)
 * 　  
 メイン関数の15パターンの場合分けを1ファイルずつ分担処理しています。  
