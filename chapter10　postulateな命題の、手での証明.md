@@ -13,7 +13,7 @@ namespace p
 --}
 ```
 （CoListが有限項か計る関数）  
-部分関数にすれば定義できるので問題ない  
+部分関数にすれば定義できるので問題ない　　-> **190126unLimitedブランチを切りました**  
 
 ## postulate infiniteDescent
 ```idris
