@@ -38,7 +38,7 @@ postulate defini3 : (x, lv:Nat)
                       (Any (Not . Limited) $ allDivSeq (divNatNZ (x `minus` 21) 64 SIsNotZ) lv)))))))
     -> (Any (Not . Limited) $ allDivSeq x (S lv))
 ```
-対偶を取れば証明できる。  
+対偶を取れば手で証明できる。  
 `defini0`も同様。  
 
 ## postulate lvDown
