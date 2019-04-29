@@ -1,6 +1,6 @@
 .  
 .  
-# from ProofColDivSeqBase
+# from ProofColDivSeqBase.idr
 
 ## postulate infiniteDescent
 ```idris
@@ -15,7 +15,7 @@ InfiniteDescent.thyで証明したからOK
 postulate base0 : any unLimited $ allDivSeq Z 2 = False
 ```
 BaseLog0.txtより、保証されるからOK  
-# from ProofColDivSeqLvDown
+# from ProofColDivSeqLvDown.idr
 
 ## postulate dspCut
 ```idris
@@ -47,7 +47,7 @@ postulate lvDown : (n, lv:Nat) -> P n lv -> P n (pred lv)
 ```
 ProofColDivSeqLvDown.idrで`lvDown'`を証明したからOK  
 
-# from sub0xxxxx
+# from sub0xxxxx.idr
 ## postulate b18x3To3x'
 ```idris
 postulate b18x3To3x' :
@@ -55,7 +55,7 @@ postulate b18x3To3x' :
 ```
 [chapter08](chapter08　レベル0のallDivSeqは、全て有限項)の「十分条件1つ目」の表よりOK  
 以下14個も同様。  
-# from ProofColDivSeqMain
+# from ProofColDivSeqMain.idr
 ## 無し
 .  
 .  
