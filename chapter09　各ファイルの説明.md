@@ -45,7 +45,7 @@ Isabelleを使っています。
 
 ## ProofColDivSeqPostulate.idr
 * 　  
-postulateな命題37個を置いています。  
+postulateな命題<s>37個</s>23個を置いています。  
 
 ## Sub01...~Sub15....idr(s)
 * 　  
