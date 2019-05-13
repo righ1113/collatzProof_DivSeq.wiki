@@ -1,13 +1,13 @@
 ## Falseの場合（無限項が存在しない）
-Falseの場合は易しい。  
+`False`の場合は易しい。  
 ```idris
 ProofColDivSeqMain.idrより
 lvDown2 : (n, lv:Nat)
   -> All Limited (allDivSeq (n+n+n) lv)
     -> All Limited (allDivSeq (n+n+n) (pred lv)) -- predは-1する関数
 ```
-・lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良い。  
-・lv=(S lv)の場合は、allDivSeqの定義より、  
+・`lv=0`の場合は、`pred 0 = 0`なので、引数をそのまま返せば良い。  
+・`lv=(S lv)`の場合は、`allDivSeq`の定義より、  
 ```idris
   allDivSeq x (S lv) = allDivSeq x lv　 ┓――――――――――――――――――――→ allDivSeq x lv
                     ++ allDivSeqA x lv　┃　　　　　　　　　　　　　　ロ　レベルが一つ下がったallDivSeqにも無限項は無い
@@ -22,15 +22,15 @@ lvDown2 : (n, lv:Nat)
 .  
 .  
 ## Trueの場合（無限項が存在する）
-Trueの場合は少し厄介である。  
+`True`の場合は少し厄介である。  
 ```idris
 ProofColDivSeqLvDown.idrより
   lvDown' : (n, lv:Nat) -> Any (Not . Limited) $ allDivSeq n lv
                         -> Any (Not . Limited) $ allDivSeq n (pred lv)
 
 ```
-・lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良い。  
-・lv=(S lv)の場合は、allDivSeqの定義より、  
+・`lv=0`の場合は、`pred 0 = 0`なので、引数をそのまま返せば良い。  
+・`lv=(S lv)`の場合は、`allDivSeq`の定義より、  
   
 ### (A)allDivSeq x lvに無限項があった場合  
 ```idris
@@ -54,7 +54,7 @@ ProofColDivSeqLvDown.idrより
                     ++ allDivSeqF x lv      　　　　           ++ allDivSeqF x (pred lv)
                     ++ allDivSeqG x lv                        ++ allDivSeqG x (pred lv)
 ```
-allDivSeqDの定義は以下である。  
+`allDivSeqD`の定義は以下である。  
 ```idris
   allDivSeqD : Nat -> Nat -> List (Maybe (CoList Integer))
   allDivSeqD x Z =
@@ -66,8 +66,8 @@ allDivSeqDの定義は以下である。
       then map ([3,-2] `dsp`) $ allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) (S lv)
       else []
 ```
-Zの時は、predの性質より、引数と戻りが同じになるので、引数をそのまま返せば良い。  
-(S lv)で、else節は空リストですが、これは無限項である事と矛盾あうる。then節だけを考えれば良い。  
+`Z`の時は、`pred`の性質より、引数と戻りが同じになるので、引数をそのまま返せば良い。  
+`(S lv)`で、else節は空リストですが、これは無限項である事と矛盾あうる。then節だけを考えれば良い。  
 then節では頭に`map ([3,-2] `dsp`) $`が付いているが、これの有無は、割数列の無限性に影響しないので、外す。  
 よって、  
 ```idris
@@ -77,8 +77,8 @@ allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) (S lv)　★―――――――――
 　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　を使う！
 だからallDivSeqD x (pred lv)にも無限項は存在する！
 ```
-lvDown'の定義中に、lvDown'を使うのである。  
-引数がlvからZ, (S lv)になって1段下がっているので、1段上のlvDown'を使う事が許される。  
+`lvDown'`の定義中に、`lvDown'`を使うのである。  
+引数がlvからZ, (S lv)になって1段下がっているので、1段上の`lvDown'`を使う事が許される。  
 AgdaやIdrisでは基本のテクニックである。  
 .  
 .  
