@@ -3,8 +3,8 @@ Falseの場合は易しい。
 ```idris
 ProofColDivSeqMain.idrより
 lvDown2 : (n, lv:Nat)
-  -> any unLimited (allDivSeq (n+n+n) lv) = False
-    -> any unLimited (allDivSeq (n+n+n) (pred lv)) = False -- predは-1する関数
+  -> All Limited (allDivSeq (n+n+n) lv)
+    -> All Limited (allDivSeq (n+n+n) (pred lv)) -- predは-1する関数
 ```
 ・lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良い。  
 ・lv=(S lv)の場合は、allDivSeqの定義より、  
@@ -25,8 +25,8 @@ lvDown2 : (n, lv:Nat)
 Trueの場合は少し厄介である。  
 ```idris
 ProofColDivSeqLvDown.idrより
-  lvDown' : (n, lv:Nat) -> myAny (\t => not (limited t)) $ allDivSeq n lv = True
-                        -> myAny (\t => not (limited t)) $ allDivSeq n (pred lv) = True
+  lvDown' : (n, lv:Nat) -> Any (Not . Limited) $ allDivSeq n lv
+                        -> Any (Not . Limited) $ allDivSeq n (pred lv)
 
 ```
 ・lv=0の場合は、pred 0 = 0なので、引数をそのまま返せば良い。  
