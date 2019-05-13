@@ -56,14 +56,14 @@ ProofColDivSeqLvDown.idrより
 ```
 allDivSeqDの定義は以下である。  
 ```idris
-  allDivSeqD : Nat -> Nat -> List (Maybe (List Integer))
+  allDivSeqD : Nat -> Nat -> List (Maybe (CoList Integer))
   allDivSeqD x Z =
-    if ((x+1) `myMod` 2) == 0 && (((x+1) `myMod` 2) `myMod` 2) == 1
-      then [[3,-2] `dsp` (Just (divSeq ((x+1)*3 `myDiv` 2)))]
+    if (modNatNZ (x+1) 2 SIsNotZ) == 0 && (modNatNZ (modNatNZ (x+1) 2 SIsNotZ) 2 SIsNotZ) == 1
+      then [[3,-2] `dsp` (Just (divSeq (divNatNZ ((x+1)*3) 2 SIsNotZ)))]
       else []
   allDivSeqD x (S lv) =
-    if ((x+1) `myMod` 2) == 0
-      then map ([3,-2] `dsp`) $ allDivSeq ((x+1)*3 `myDiv` 2) (S lv)
+    if (modNatNZ (x+1) 2 SIsNotZ) == 0
+      then map ([3,-2] `dsp`) $ allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) (S lv)
       else []
 ```
 Zの時は、predの性質より、引数と戻りが同じになるので、引数をそのまま返せば良い。  
@@ -71,10 +71,10 @@ Zの時は、predの性質より、引数と戻りが同じになるので、引
 then節では頭に`map ([3,-2] `dsp`) $`が付いているが、これの有無は、割数列の無限性に影響しないので、外す。  
 よって、  
 ```idris
-allDivSeq ((x+1)*3 `myDiv` 2) (S lv)　★――――――――――――→　allDivSeq ((x+1)*3 `myDiv` 2) lv　★
-　　　　　　　　　　　　　　　　　　　　　　　　ここで
-　　　　　　　　　　　　　　　　　　　　　　　　lvDown'
-　　　　　　　　　　　　　　　　　　　　　　　　を使う！
+allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) (S lv)　★――――――――――――→　allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) lv　★
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　ここで
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　lvDown'
+　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　を使う！
 だからallDivSeqD x (pred lv)にも無限項は存在する！
 ```
 lvDown'の定義中に、lvDown'を使うのである。  
