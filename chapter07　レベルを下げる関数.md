@@ -78,7 +78,7 @@ allDivSeq (divNatNZ ((x+1)*3) 2 SIsNotZ) (S lv)　★―――――――――
 だからallDivSeqD x (pred lv)にも無限項は存在する！
 ```
 `lvDown'`の定義中に、`lvDown'`を使うのである。  
-引数がlvからZ, (S lv)になって1段下がっているので、1段上の`lvDown'`を使う事が許される。  
+引数が`lv`から`(S lv)`になって1段下がっているので、1段上の`lvDown'`を使う事が許される。  
 AgdaやIdrisでは基本のテクニックである。  
 .  
 .  
