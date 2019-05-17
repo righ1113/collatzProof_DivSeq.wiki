@@ -7,7 +7,7 @@
 ## BaseLog0.txt
 * 「レベル2の、コラッツ値0の割数列は、全て有限項」の実行結果である。  
 ```idris
-    any unLimited $ allDivSeq Z 2 = False
+    All Limited $ allDivSeq Z 2
 ```
 
 ## Extension.egi
