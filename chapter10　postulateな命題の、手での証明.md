@@ -6,13 +6,13 @@
 ```idris
 postulate infiniteDescent :
   ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
-    -> any unLimited $ allDivSeq Z 2 = False
-      -> any unLimited $ allDivSeq (n+n+n) 2 = False
+    -> All Limited $ allDivSeq Z 2
+-> All Limited $ allDivSeq (n+n+n) 2
 ```
 InfiniteDescent.thyで証明したからOK  
 ## postulate base0
 ```idris
-postulate base0 : any unLimited $ allDivSeq Z 2 = False
+postulate base0 : All Limited $ allDivSeq Z 2
 ```
 BaseLog0.txtより、保証されるからOK  
 # from ProofColDivSeqLvDown.idr
