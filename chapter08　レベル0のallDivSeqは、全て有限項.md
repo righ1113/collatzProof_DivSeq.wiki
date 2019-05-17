@@ -4,12 +4,12 @@
 ```idris
 
 P : Nat -> Nat -> Type
-P n lv = any unLimited $ allDivSeq (n+n+n) lv = True
+P n lv = Not $ All Limited $ allDivSeq (n+n+n) lv
 
 postulate infiniteDescent :
   ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
-    -> any unLimited $ allDivSeq Z 2 = False
-      -> any unLimited $ allDivSeq (n+n+n) 2 = False
+    -> All Limited $ allDivSeq Z 2
+-> All Limited $ allDivSeq (n+n+n) 2
 
 ```
 
@@ -57,23 +57,23 @@ ___
 レベル2の、コラッツ値0の割数列は、全て有限項である。
 ### 定理8-2
 ```idris
-    any unLimited $ allDivSeq Z 2 = False
+  All Limited $ allDivSeq Z 2
 ```
 これは、実際にプログラムで計算できるので、実行して確認をおこなった。  
 [BaseLog0.txt](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/BaseLog0.txt)を参照してください。  
 
 ## 詰め
-`any unLimited $ allDivSeq (n+n+n) 2 = False`が言えたので、後はこれのレベルを0まで下げて、完成である。
+`All Limited $ allDivSeq (n+n+n) 2`が言えたので、後はこれのレベルを0まで下げて、完成である。
 
 ### 定理8-3
 ```idris
 
-allDivSeqInfFalse' : any unLimited (allDivSeq (n+n+n) 2) = False
+allDivSeqInfFalse' : All Limited (allDivSeq (n+n+n) 2)
 allDivSeqInfFalse' = infiniteDescent unifi base0
 
 -- 最終的な定理
 allDivSeqInfFalse : (n:Nat)
-  -> any unLimited (allDivSeq (n+n+n) 0) = False
+  -> All Limited (allDivSeq (n+n+n) 0)
 allDivSeqInfFalse n = lvDown2 n 1 $ lvDown2 n 2 allDivSeqInfFalse'
 
 ```
