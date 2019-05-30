@@ -1,6 +1,12 @@
 ## Welcome to the collatzProof_DivSeq wiki!
 .  
 .  
+## 証明の流れ
+1. 定理証明支援系Idrisを用いて、コラッツ予想を、いくつかのpostulateな命題(無条件の仮定)に還元する。  
+2. postulateな命題を、手で証明する。  
+
+.  
+.  
 ## 目次
 - 第1部　全ての3の倍数の奇数は、完全割数列で表わされる
 	- [chapter01　はじめに](chapter01　はじめに)
