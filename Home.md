@@ -10,26 +10,16 @@
 ## 目次
 - 第1部　全ての3の倍数の奇数は、完全割数列で表わされる
 	- [chapter01　はじめに](chapter01　はじめに)
-		- コラッツ予想
-		- 割数列と完全割数列
-		- 3の倍数の奇数だけ調べれば良い
 	- [chapter02　star変換](chapter02　star変換)
-		- star変換
-		- 全ての3の倍数の奇数は、完全割数列で表わされる
-- 第2部　レベル0のallDivSeqは、全て有限項
+- 第2部　divSeqは全て有限項
 	- [chapter03　拡張完全割数列](chapter03　拡張完全割数列)
 	- [chapter04　拡張コラッツ予想](chapter04　拡張コラッツ予想)
-	- [chapter05　allDivSeq](chapter05　allDivSeq)
-		- レベル
-		- allDivSeq
+	- [chapter05　divSeq](chapter05　divSeq)
 	- [chapter06　無限降下法](chapter06　無限降下法)
-	- [chapter07　レベルを下げる関数](chapter07　レベルを下げる関数)
-		- Falseの場合
-		- Trueの場合
-	- [chapter08　レベル0のallDivSeqは、全て有限項](chapter08　レベル0のallDivSeqは、全て有限項)
+	- [chapter07　divSeqは全て有限項](chapter07　divSeqは全て有限項)
 - 第3部　Idrisによる証明の形式化
-	- [chapter09　各ファイルの説明](chapter09　各ファイルの説明)
-	- [chapter10　postulateな命題の、手での証明](chapter10　postulateな命題の、手での証明)
+	- [chapter08　各ファイルの説明](chapter08　各ファイルの説明)
+	- [chapter09　postulateな命題の、手での証明](chapter09　postulateな命題の、手での証明)
 ___
 .  
 .  
