@@ -1,28 +1,26 @@
 ## 土台
 無限降下法である。  
-証明するのは、レベル2の割数列が全て有限項である事である。  
+証明するのは、完全割数列が全て有限項である事である。  
 ```idris
 
-P : Nat -> Nat -> Type
-P n lv = Not $ All Limited $ allDivSeq (n+n+n) lv
+P : Nat -> Type
+P n = Limited $ divSeq (n+n+n)
 
-postulate infiniteDescent :
-  ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
-    -> All Limited $ allDivSeq Z 2
--> All Limited $ allDivSeq (n+n+n) 2
+postulate infiniteDescent0 :
+  ((n:Nat) -> (Not . P) (S n) -> (m ** (LTE (S m) (S n), (Not . P) m)))
+    -> P Z
+      -> P n
 
 ```
 
 ## 十分条件1つ目
-レベル2の、1以上のコラッツ値cに無限項の割数列があるならば、それより小さいc'にも、無限項の割数列が存在する、である。
-### 定理8-1
+1以上のコラッツ値cに無限項の割数列があるならば、それより小さいc'にも、無限項の割数列が存在する、である。
+### 定理7-1
 ```idris
-  ((n:Nat) -> P (S n) 2 -> (m ** (LTE (S m) (S n), P m 2)))
+unifi : (n:Nat) -> (Not . P) (S n) -> (m ** (LTE (S m) (S n), (Not . P) m))
 ```
 コラッツ値がcである無限項の割数列を仮定して、コラッツ値が小さくなるようなstar変換を施す。  
 （star変換を施しても、割数列の無限性は変わらない）  
-このときレベルが変わるので、レベルを下げる関数を使って、レベルを2に統一する。  
-![img](img/divSeq_LvDown.jpg "レベルを下げる")  
 .  
 .  
 場合分けで証明する。  
@@ -54,28 +52,22 @@ ___
 これで十分条件1つ目が成り立った。  
 
 ## 十分条件2つ目
-レベル2の、コラッツ値0の割数列は、全て有限項である。
-### 定理8-2
+コラッツ値0の`divSeq`は、有限項である。
+### 定理7-2
 ```idris
-  All Limited $ allDivSeq Z 2
+base0 : P Z
+base0 = rewrite definiP Z in
+        rewrite definiDivSeq0 in IsLimited (Z ** definiLimited0)
 ```
-これは、実際にプログラムで計算できるので、実行して確認をおこなった。  
-[BaseLog0.txt](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program/BaseLog0.txt)を参照してください。  
 
 ## 詰め
-`All Limited $ allDivSeq (n+n+n) 2`が言えたので、後はこれのレベルを0まで下げて、完成である。
+十分条件二つが言えたので、無限降下法により完成である。
 
-### 定理8-3
+### 定理7-3
 ```idris
-
-allDivSeqInfFalse' : All Limited (allDivSeq (n+n+n) 2)
-allDivSeqInfFalse' = infiniteDescent unifi base0
-
 -- 最終的な定理
-allDivSeqInfFalse : (n:Nat)
-  -> All Limited (allDivSeq (n+n+n) 0)
-allDivSeqInfFalse n = lvDown2 n 1 $ lvDown2 n 2 allDivSeqInfFalse'
-
+divSeqLimited : (n : Nat) -> Limited $ divSeq (n+n+n)
+divSeqLimited n = replace (definiP n) {P=id} $ infiniteDescent0 unifi base0
 ```
 .  
 .  
