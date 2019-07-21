@@ -46,4 +46,4 @@ Egisonで確認した。[Extension.egi](https://github.com/righ1113/collatzProof
 .  
 .  
 ## 方針
-chapter05~08で、拡張コラッツ予想を証明する。  
+chapter05~07で、拡張コラッツ予想を証明する。  
