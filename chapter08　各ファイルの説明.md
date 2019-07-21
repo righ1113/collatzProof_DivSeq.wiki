@@ -4,12 +4,6 @@
 .  
 
 # other
-## BaseLog0.txt
-* 「レベル2の、コラッツ値0の割数列は、全て有限項」の実行結果である。  
-```idris
-    All Limited $ allDivSeq Z 2
-```
-
 ## Extension.egi
 * 定理4-1
 ```idris
@@ -29,16 +23,16 @@ Isabelleを使っている。
 
 # Idris
 ## ProofColDivSeqBase.idr
-* ベースとなる部分を作っている。allDivSeqなど  
-
-## ProofColDivSeqLvDown.idr
-* レベルを下げる関数の定義・証明をおこなっている。  
+* ベースとなる部分を作っている。divSeqなど  
 
 ## ProofColDivSeqMain.idr
 * メインの処理である。無限降下法を使って、15パターンの場合分けと証明をおこなっている。  
 
 ## ProofColDivSeqPostulate.idr
-* postulateな命題<s>37個</s>23個を置いている。  
+* postulateな命題10個を置いている。  
+
+## ProofColDivSeqPostuProof.idr
+* postulateだったが、証明できた命題を置いている。  
 
 ## Sub01...~Sub15....idr(s)
 * メイン関数の15パターンの場合分けを1ファイルずつ分担処理している。  
