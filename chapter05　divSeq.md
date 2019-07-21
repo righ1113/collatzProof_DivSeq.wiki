@@ -1,35 +1,25 @@
-## レベル
-`divSeq x`　を、`x`をコラッツ値として、通常（全ての要素が正）の完全割数列を返す関数とする。  
-これを、レベル0の完全割数列とする。  
-レベル0の完全割数列に、star変換を一度施したものを、レベル1の完全割数列とする。  
-以下、star変換を一度施すごとに、レベルが1上がるものとする。
+## divSeq
+`divSeq x`は、`x`をコラッツ値として、通常（全ての要素が正）の割数列を返す関数である。  
+`CoList`を使うことにより、有限項／無限項どちらも取りうる。  
 
-レベル1以上の完全割数列は、要素が0や負数であるものが含まれる。  
-証明では、レベル3までの完全割数列を使用する。
-
-## allDivSeq
-`allDivSeq`は、あるコラッツ値の、指定されたレベル以下の、全ての完全割数列を返す関数である。  
-
-以下は簡略化した説明である。  
-第一引数は、コラッツ値である。  
-第二引数は、レベルである。  
-`allDivSeq 3 1`を例にとって説明する。  
-star変換を1回施して、コラッツ値が3になるものを考えて、  
 ```idris
-allDivSeq 3 1  
-　= B[1,-2] + allDivSeq 21 0  
-　, C[4,-4] + allDivSeq 15 0  
-　, D[3,-2] + allDivSeq 6 0  
-　, E[2,-4] + allDivSeq 45 0  
+divSeq : Nat -> CoList Integer
+divSeq n = divSeq' n n
+  where
+    divSeq' : Nat -> Nat -> CoList Integer
+    divSeq' n     Z     = []
+    divSeq' Z     (S k) = []
+    divSeq' (S n) (S k) with (parity n)
+      divSeq' (S (S (j + j))) (S k) | Odd  = divSeq' (S j) k
+      divSeq' (S (j + j)    ) (S k) | Even =
+        map toIntegerNat
+          (unfoldr (\b => if b <= 1 then Nothing
+                                    else Just (countEven (b*3+1) (b*3+1) 0) ) (S (j + j)))
 ```
-と再帰的に表せる。  
-第二引数が0になった所で、そのコラッツ値があらわす、  
-全ての項が正の完全割数列（`divSeq`）を当てはめる。偶数は無視する。  
-```idris
-allDivSeq 3 1  
-　= B[1,-2] + [6]  
-　, C[4,-4] + [1,1,1,5,4]  
-　, D[3,-2] + Nothing  
-　, E[2,-4] + [3,2,3,4]  
-```
-となる。  
+
+- `divSeq 0`は、空コリストを返す。  
+- それ以外の偶数は、因数2を落とした奇数の割数列を返す。  
+- 奇数の時は、対応した割数列を返す。  
+
+.  
+.  
