@@ -9,7 +9,7 @@
 - 第2部　divSeq(n)は有限項
 	- [chapter05　divSeqとallDivSeq](chapter05　divSeqとallDivSeq)
 	- [chapter06　整礎帰納法](chapter06　整礎帰納法)
-	- [chapter07　目標の定理の証明](chapter07　目標の定理の証明)
+	- [chapter07　最終的な定理の証明](chapter07　最終的な定理の証明)
 - 第3部　Idrisによる証明の形式化
 	- [chapter08　各ファイルの説明](chapter08　各ファイルの説明)
 	- [chapter09　値コンストラクタの正当性](chapter09　値コンストラクタの正当性)
