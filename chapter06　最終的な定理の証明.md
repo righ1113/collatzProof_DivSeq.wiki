@@ -1,17 +1,30 @@
 ## 土台
-無限降下法である。  
-証明するのは、divSeq(3n)が有限項である事である。  
+補題`fToA`と、最終的な定理`limitedDivSeq`を相互再帰で証明する。  
+
+.  
+.  
+
+## `fToA`の十分条件
+
+.  
+.  
+
+## `limitedDivSeq`の十分条件
+
+.  
+.  
+
+## 詰め
+それぞれの十分条件が言えたので、相互再帰を使って完成である。
+
+### 定理7-3
 ```idris
-
-P : Nat -> Type
-P n = Limited $ divSeq (n+n+n)
-
-postulate infiniteDescent0 :
-  ((n:Nat) -> (Not . P) (S n) -> (m ** (LTE (S m) (S n), (Not . P) m)))
-    -> P Z
-      -> P n
-
+-- 最終的な定理
+divSeqLimited : (n : Nat) -> Limited $ divSeq (n+n+n)
+divSeqLimited n = replace (definiP n) {P=id} $ infiniteDescent0 unifi base0
 ```
+.  
+.  
 
 ## 十分条件1つ目
 1以上のコラッツ値cに無限項の割数列があるならば、それより小さいc'にも、無限項の割数列が存在する、である。
@@ -59,18 +72,6 @@ base0 : P Z
 base0 = rewrite definiP Z in
         rewrite definiDivSeq0 in IsLimited (Z ** definiLimited0)
 ```
-
-## 詰め
-十分条件二つが言えたので、無限降下法により完成である。
-
-### 定理7-3
-```idris
--- 最終的な定理
-divSeqLimited : (n : Nat) -> Limited $ divSeq (n+n+n)
-divSeqLimited n = replace (definiP n) {P=id} $ infiniteDescent0 unifi base0
-```
-.  
-.  
 
 ### memo
 ___
