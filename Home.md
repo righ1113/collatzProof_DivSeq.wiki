@@ -6,7 +6,7 @@
 	- [chapter01　はじめに](chapter01　はじめに)
 	- [chapter02　star変換](chapter02　star変換)
 	- [chapter03　拡張star変換と拡張完全割数列](chapter03　拡張star変換と拡張完全割数列)
-- 第2部　divSeq(n)は有限項
+- 第2部　divSeq(n)は有限長
 	- [chapter04　divSeqとallDivSeq](chapter04　divSeqとallDivSeq)
 	- [chapter05　整礎帰納法](chapter05　整礎帰納法)
 	- [chapter06　最終的な定理の証明](chapter06　最終的な定理の証明)
