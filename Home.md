@@ -7,12 +7,12 @@
 	- [chapter02　star変換](chapter02　star変換)
 	- [chapter03　拡張star変換と拡張完全割数列](chapter03　拡張star変換と拡張完全割数列)
 - 第2部　divSeq(n)は有限項
-	- [chapter05　divSeqとallDivSeq](chapter05　divSeqとallDivSeq)
-	- [chapter06　整礎帰納法](chapter06　整礎帰納法)
-	- [chapter07　最終的な定理の証明](chapter07　最終的な定理の証明)
+	- [chapter04　divSeqとallDivSeq](chapter04　divSeqとallDivSeq)
+	- [chapter05　整礎帰納法](chapter05　整礎帰納法)
+	- [chapter06　最終的な定理の証明](chapter06　最終的な定理の証明)
 - 第3部　Idrisによる証明の形式化
-	- [chapter08　各ファイルの説明](chapter08　各ファイルの説明)
-	- [chapter09　値コンストラクタの正当性](chapter09　値コンストラクタの正当性)
+	- [chapter07　各ファイルの説明](chapter07　各ファイルの説明)
+	- [chapter08　値コンストラクタの正当性](chapter08　値コンストラクタの正当性)
 ___
 .  
 .  
