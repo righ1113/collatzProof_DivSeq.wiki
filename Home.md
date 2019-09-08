@@ -12,7 +12,7 @@
 	- [chapter07　divSeq(3n)は有限項](chapter07　divSeq(3n)は有限項)
 - 第3部　Idrisによる証明の形式化
 	- [chapter08　各ファイルの説明](chapter08　各ファイルの説明)
-	- [chapter09　postulateな命題の、手での証明](chapter09　postulateな命題の、手での証明)
+	- [chapter09　値コンストラクタの正当性](chapter09　値コンストラクタの正当性)
 ___
 .  
 .  
