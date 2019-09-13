@@ -65,3 +65,15 @@ zの拡張割数列に拡張コラッツ操作を施すと、z'の拡張割数�
 <br />
 <br />
 <br />
+
+### 定理3-4
+```idris
+あるコラッツ値（一度コラッツ操作したものをα）から
+・1回拡張star変換したものを、複数回拡張コラッツ操作すると、αに戻る  
+```
+Egisonで証明した。  
+[Extension.egi](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program3/Extension.egi)を参照してください。  
+
+<br />
+<br />
+<br />
