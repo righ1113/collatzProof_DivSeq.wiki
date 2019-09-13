@@ -1,6 +1,9 @@
 ## Welcome to the collatzProof_DivSeq wiki!
-.  
-.  
+
+<br />
+<br />
+<br />
+  
 ## 目次
 - 第1部　完全割数列と拡張完全割数列
 	- [chapter01　はじめに](chapter01　はじめに)
@@ -14,23 +17,24 @@
 	- [chapter07　各ファイルの説明](chapter07　各ファイルの説明)
 	- [chapter08　値コンストラクタの正当性](chapter08　値コンストラクタの正当性)
 ___
-.  
-.  
-.  
-.  
-.  
-.  
-.  
-.  
+
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+<br />
+
 ## (旧)証明のラフスケッチ
 ![img](img/divSeq_logic2.jpg "(旧)証明のラフスケッチ")  
 ・1以上の全てのcより、**無限項の割数列を含む**小さいc'が存在する　ですね  
-.  
-.  
 
-
-
-
+<br />
+<br />
+<br />
 
 
 
