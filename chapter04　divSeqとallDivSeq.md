@@ -35,3 +35,11 @@ divSeq n = divSeq' (S (S (S (n+n+n+n+n+n)))) (S (S (S (n+n+n+n+n+n)))) where
 <br />
 <br />
 <br />
+
+## FirstLimitedとAllLimited
+`allDivSeq`を引数に取る述語`FirstLimited`と`AllLimited`については、  
+chapter08で説明する。  
+
+<br />
+<br />
+<br />
