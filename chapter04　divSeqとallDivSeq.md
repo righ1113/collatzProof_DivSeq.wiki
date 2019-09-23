@@ -30,7 +30,7 @@ divSeq n = divSeq' (S (S (S (n+n+n+n+n+n)))) (S (S (S (n+n+n+n+n+n)))) where
 
 ## allDivSeq
 `allDivSeq t`は、`6t+3`をコラッツ値として、`6t+3`の完全割数列及び、  
-全ての拡張完全割数列を返す関数である。  
+`6t+3`の全ての拡張完全割数列を返す関数である。  
 
 <br />
 <br />
