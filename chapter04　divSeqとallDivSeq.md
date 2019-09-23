@@ -1,6 +1,6 @@
 ## divSeq
 `divSeq t`は、`6t+3`をコラッツ値として、通常（全ての要素が正）の割数列を返す関数である。  
-`CoList`を使うことにより、有限項／無限項どちらも取りうる。  
+`CoList`を使うことにより、有限長／無限長どちらも取りうる。  
 
 ```idris
 divSeq : Nat -> CoList Integer
@@ -24,3 +24,4 @@ divSeq n = divSeq' (S (S (S (n+n+n+n+n+n)))) (S (S (S (n+n+n+n+n+n)))) where
 <br />
 <br />
 
+## allDivSeq
