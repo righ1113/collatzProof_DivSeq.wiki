@@ -50,6 +50,10 @@ limitedDivSeq : (n : Nat) -> FirstLimited $ allDivSeq n
 ```
 
 ### 手での証明
+- `∀n.First n -> ∀n.All n`と`∀n.All n -> ∀n.First n`より、`∀n.First n <-> ∀n.All n`が言える。  
+- 外延的等価性により、`∀n.First n <-> ∀n.All n`から`First <-> All`(1)が言える。  
+- `makeLimitedDivSeq`を(1)で書き換えて、`∀n.(First n -> First n) -> ∀n.First n`(2)が言える。  
+- (2)の前段に`\_->id`を渡して、最終的な定理`∀n.First n`を得る。  
 
 ### Isabelleでの証明
 
