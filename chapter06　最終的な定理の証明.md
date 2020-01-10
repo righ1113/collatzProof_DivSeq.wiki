@@ -42,17 +42,17 @@ ___
 <br />
 
 ## 詰め
-それぞれを作る関数が言えたので、相互再帰を使って完成である。
 
 ### 定理6-x
 ```idris
-mutual
-  fToA : (d : Nat) -> (n : Nat)
-    -> (FirstLimited $ allDivSeq d n -> AllLimited $ allDivSeq d n)
-
-  -- 最終的な定理
-  limitedDivSeq : (d : Nat) -> (n : Nat) -> FirstLimited $ allDivSeq d n
+-- 最終的な定理
+limitedDivSeq : (n : Nat) -> FirstLimited $ allDivSeq n
 ```
+
+### 手での証明
+
+### Isabelleでの証明
+
 <br />
 <br />
 <br />
