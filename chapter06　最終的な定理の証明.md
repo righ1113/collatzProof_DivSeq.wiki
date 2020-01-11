@@ -57,10 +57,10 @@ limitedDivSeq : (n : Nat) -> FirstLimited $ allDivSeq n
 ```
 
 ### 手での証明
-- `∀n.First$Seq n -> ∀n.All$Seq n`と`∀n.All$Seq n -> ∀n.First$Seq n`より、`∀n.First$Seq n <-> ∀n.All$Seq n`が言える。  
-- 外延的等価性により、`∀n.First$Seq n <-> ∀n.All$Seq n`から`First$Seq <-> All$Seq`(1)が言える。  
-- `makeLimitedDivSeq`を(1)で書き換えて、`∀n.(First$Seq n -> First$Seq n) -> ∀n.First$Seq n`(2)が言える。  
-- (2)に`\_->id`を渡して、最終的な定理`∀n.First$Seq n`を得る。  
+1. `∀n.First$Seq n -> ∀n.All$Seq n`と`∀n.All$Seq n -> ∀n.First$Seq n`より、`∀n.First$Seq n <-> ∀n.All$Seq n`が言える。  
+2. 外延的等価性により、`∀n.First$Seq n <-> ∀n.All$Seq n`から`First$Seq <-> All$Seq`(1)が言える。  
+3. `makeLimitedDivSeq`を(1)で書き換えて、`∀n.(First$Seq n -> First$Seq n) -> ∀n.First$Seq n`(2)が言える。  
+4. (2)に`\_->id`を渡して、最終的な定理`∀n.First$Seq n`を得る。  
 
 ### Isabelleでの証明
 
