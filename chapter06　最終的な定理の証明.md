@@ -12,6 +12,13 @@
 <br />
 
 ## `makeLimitedDivSeq`
+
+### 定理6-x
+```idris
+makeLimitedDivSeq : (n : Nat)
+  -> ((z : Nat) -> (FirstLimited $ allDivSeq z -> AllLimited $ allDivSeq z))
+    -> FirstLimited $ allDivSeq n
+```
 ___
 No.|場合|拡張star変換|変換後|小さくなったか
 |:---|:---|:---|:---|:---
