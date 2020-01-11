@@ -63,6 +63,7 @@ limitedDivSeq : (n : Nat) -> FirstLimited $ allDivSeq n
 4. (2)に`\_->id`を渡して、最終的な定理`∀n.First$Seq n`を得る。  
 
 ### Isabelleでの証明
+[Checkmate.thy](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program3/Checkmate.thy)を参照してください。  
 
 <br />
 <br />
