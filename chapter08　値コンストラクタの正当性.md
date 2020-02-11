@@ -19,6 +19,19 @@ IsFirstLimited01    : FirstLimited $ allDivSeq 1 -- 6*<1>+3 = 9
 <br />
 <br />
 
+## allDivSeqの実装の表  
+___
+場合|場合|拡張star変換|変換後|小さくなったか
+|:---|:---|:---|:---|:---
+　|_0 mod 9_|
+1|9|base caseなので無し||
+||||
+2|72t+45|E[2,-4] y=x/12-3/4|6t+3|72t+45 > 6t+3
+___
+<br />
+<br />
+<br />
+
 # data AllLimited : List (CoList Integer) -> Type
 ## ForallFtoForallA
 ```idris
