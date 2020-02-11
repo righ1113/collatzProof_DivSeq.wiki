@@ -1,7 +1,9 @@
 # image
 ![画像](img/divSeq_allFiles2.jpg "全体像")  
-.  
-.  
+
+<br />
+<br />
+<br />
 
 # other
 ## Extension.egi
@@ -12,8 +14,12 @@
 ```
 の証明である。Egisonを使っている。  
 
-.  
-.  
+## Checkmate.thy
+最終的な定理の参考証明である。Isabelleを使っている。  
+
+<br />
+<br />
+<br />
 
 # Idris
 ## ProofColDivSeqBase.idr
@@ -23,10 +29,12 @@
 * メインの処理である。整礎帰納法を使って、14パターンの場合分けと証明をおこなっている。  
 
 ## ProofColDivSeqPostulate.idr
-* postulateな命題1個を置いている。  
+* postulateな命題を置いていたが、全て証明したので、現在は空ファイルである。  
 
 ## Sub02...~Sub14....idr
 * メイン関数の14パターンの場合分けを1ファイルずつ分担処理している。  
 これらのファイルは、技術的な理由により、コードがきたない。  
-.  
-.  
+
+<br />
+<br />
+<br />
