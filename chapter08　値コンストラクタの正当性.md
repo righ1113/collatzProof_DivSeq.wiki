@@ -8,24 +8,25 @@
 
 <br />
 
-# codata FirstLimited : CoNat -> List (CoList Integer) -> Type
-## Ddown
+# data FirstLimited : List (CoList Integer) -> Type
+## IsFirstLimited01
 ```idris
-Ddown : (n : Nat) -> FirstLimited (S d) $ allDivSeq n -> FirstLimited d $ allDivSeq n
+IsFirstLimited01    : FirstLimited $ allDivSeq 1 -- 6*<1>+3 = 9
 ```
-型`FirstLimited`の真偽は、CoNat`d`に依らないので、`(S d)`で真なら、`d`でも真である。  
+`9`の完全割数列は有限長である。  
 
 <br />
 <br />
 <br />
 
-# codata AllLimited : CoNat -> List (CoList Integer) -> Type
+# data AllLimited : List (CoList Integer) -> Type
 ## ForallFtoForallA
 ```idris
-    ForallFtoForallA : ((n : Nat) -> FirstLimited d $ allDivSeq n)
-      -> ((k : Nat) -> AllLimited d $ allDivSeq k)
+    ForallFtoForallA : ((n : Nat) -> FirstLimited $ allDivSeq n)
+      -> ((k : Nat) -> AllLimited $ allDivSeq k)
 ```
 全ての`n`に対して`FirstLimited`が真（つまりコラッツ予想が真）ならば、全ての`k`に対して`AllLimited`も真である。  
+`∀n.First$Seq n -> ∀k.All$Seq k`。  
 
 <br />
 <br />
