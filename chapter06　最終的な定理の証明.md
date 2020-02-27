@@ -1,5 +1,5 @@
 ## 証明の流れ
-補題`fToA`と、最終的な定理`limitedDivSeq`を相互再帰で証明する。  
+  
 
 <br />
 <br />
@@ -16,8 +16,8 @@
 ### 定理6-x
 ```idris
 makeLimitedDivSeq : (n : Nat)
-  -> ((z : Nat) -> (FirstLimited $ allDivSeq z -> AllLimited $ allDivSeq z))
-    -> FirstLimited $ allDivSeq n
+  -> ((z : Nat) -> ((FirstLimited . ProofColDivSeqBase.allDivSeq) z -> (AllLimited . ProofColDivSeqBase.allDivSeq) z))
+    -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
 ```
 ___
 No.|場合|拡張star変換|変換後|小さくなったか
@@ -53,14 +53,14 @@ ___
 ### 定理6-x
 ```idris
 -- 最終的な定理
-limitedDivSeq : (n : Nat) -> FirstLimited $ allDivSeq n
+limitedDivSeq : (n : Nat) -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
 ```
 
 ### 手での証明
-1. `∀n.First$Seq n -> ∀n.All$Seq n`と`∀n.All$Seq n -> ∀n.First$Seq n`より、`∀n.First$Seq n <-> ∀n.All$Seq n`が言える。  
-2. 外延的等価性により、`∀n.First$Seq n <-> ∀n.All$Seq n`から`First$Seq <-> All$Seq`(1)が言える。  
-3. `makeLimitedDivSeq`を(1)で書き換えて、`∀z.(First$Seq z -> First$Seq z) -> ∀n.First$Seq n`(2)が言える。  
-4. (2)に`\_->id`を渡して、最終的な定理`∀n.First$Seq n`を得る。  
+1. `∀n.First.Seq n -> ∀n.All.Seq n`と`∀n.All.Seq n -> ∀n.First.Seq n`より、`∀n.First.Seq n <-> ∀n.All.Seq n`が言える。  
+2. 外延的等価性により、`∀n.First.Seq n <-> ∀n.All.Seq n`から`First.Seq <-> All.Seq`(1)が言える。  
+3. `makeLimitedDivSeq`を(1)で書き換えて、`∀z.(First.Seq z -> First.Seq z) -> ∀n.First.Seq n`(2)が言える。  
+4. (2)に`\_->id`を渡して、最終的な定理`∀n.First.Seq n`を得る。  
 
 ### Isabelleでの証明
 [Checkmate.thy](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program3/Checkmate.thy)を参照してください。  
