@@ -62,7 +62,7 @@ limitedDivSeq : (n : Nat) -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
 3. `makeLimitedDivSeq`を(1)で書き換えて、`∀z.(First.Seq z -> First.Seq z) -> ∀n.First.Seq n`(2)が言える。  
 4. (2)に`\_->id`を渡して、最終的な定理`∀n.First.Seq n`を得る。  
 
-### Isabelleでの証明
+### Isabelleでの参考証明
 [Checkmate.thy](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program3/Checkmate.thy)を参照してください。  
 
 <br />
