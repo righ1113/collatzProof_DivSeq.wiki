@@ -19,6 +19,11 @@ makeLimitedDivSeq : (n : Nat)
   -> ((z : Nat) -> ((FirstLimited . ProofColDivSeqBase.allDivSeq) z -> (AllLimited . ProofColDivSeqBase.allDivSeq) z))
     -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
 ```
+
+<br />
+
+整礎帰納法と場合分けを使って証明する。  
+
 ___
 No.|場合|拡張star変換|変換後|小さくなったか
 |:---|:---|:---|:---|:---
