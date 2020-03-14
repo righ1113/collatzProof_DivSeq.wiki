@@ -1,28 +1,31 @@
-## 証明の流れ
-  
 
 <br />
 <br />
 <br />
 
-## `makeFtoA`
-
-<br />
-<br />
-<br />
-
-## `makeLimitedDivSeq`
-
-### 定理6-x
+### 定理6-1
 ```idris
 makeLimitedDivSeq : (n : Nat)
-  -> ((z : Nat) -> ((FirstLimited . ProofColDivSeqBase.allDivSeq) z -> (AllLimited . ProofColDivSeqBase.allDivSeq) z))
-    -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
+  -> ((z : Nat) -> ((FirstLimited . allDivSeq) z -> (AllLimited . allDivSeq) z))
+    -> (FirstLimited . allDivSeq) n
+makeLimitedDivSeq n firstToAll = wfInd {P=(\z=>(FirstLimited . allDivSeq) z)} {rel=LT'} (step firstToAll) n where
+  step : ((z : Nat) -> ((FirstLimited . allDivSeq) z -> (AllLimited . allDivSeq) z))
+    -> (x : Nat) -> ((y : Nat) -> LT' y x -> (FirstLimited . allDivSeq) y)
+      -> (FirstLimited . allDivSeq) x
+...
+    -- 例 6 mod 9
+    step firstToAll (S (S (j + j + j)))     rs | ThreeOne
+      = (IsFirstLimited09 j . firstToAll j) (rs j $ lteToLt' $ lte18t15 j)
+...
 ```
 
 <br />
 
 整礎帰納法と場合分けを使って証明する。  
+各場合分けの数に対し、  
+1. `rs`を使って数を小さくし、  
+2. `firstToAll`を使って述語を`AllLimited`に変え、  
+3. `IsFirstLimitedxx`を使って述語と数を元に戻す。  
 
 ___
 No.|場合|拡張star変換|変換後|小さくなったか
@@ -53,9 +56,7 @@ ___
 <br />
 <br />
 
-## 詰め
-
-### 定理6-x
+### 定理6-2
 ```idris
 -- 最終的な定理
 limitedDivSeq : (n : Nat) -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
