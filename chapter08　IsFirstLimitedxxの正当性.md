@@ -2,7 +2,7 @@
 <br />
 <br />
 
-`FirstLimited`と`AllLimited`の値コンストラクタの正当性を説明する。  
+`FirstLimited`と`AllLimited`のコンストラクタの正当性を説明する。  
 - `FirstLimited` ： 完全割数列は有限長である  
 - `AllLimited` ： 完全割数列および拡張完全割数列達は全て有限長である  
 
