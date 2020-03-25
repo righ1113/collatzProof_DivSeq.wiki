@@ -9,6 +9,14 @@
 <br />
 
 # data FirstLimited : List (CoList Integer) -> Type
+## ForallAtoForallF
+```idris
+    ForallAtoForallF : ((k : Nat) -> (AllLimited . allDivSeq) k)
+      -> ((n : Nat) -> (FirstLimited . allDivSeq) n)
+```
+全ての`k`に対して`AllLimited`が真ならば、全ての`n`に対して`FirstLimited`も真である。  
+`∀k.All.Seq k -> ∀n.First.Seq n`。  
+
 ## IsFirstLimited01
 ```idris
 IsFirstLimited01    : FirstLimited $ allDivSeq 1 -- 6*<1>+3 = 9
