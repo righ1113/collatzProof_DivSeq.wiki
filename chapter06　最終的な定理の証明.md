@@ -54,7 +54,7 @@ No.|場合|拡張star変換|変換後|小さくなったか
 ___
 
 `IsFirstLimitedxx`の正当性については、
-[chapter08](chapter08　値コンストラクタの正当性)
+[chapter08](chapter08　IsFirstLimitedxxの正当性)
 を参照してください。  
 
 <br />
