@@ -15,7 +15,7 @@
 	- [chapter06　最終的な定理の証明](chapter06　最終的な定理の証明)
 - 第3部　Idrisによる証明の形式化
 	- [chapter07　各ファイルの説明](chapter07　各ファイルの説明)
-	- [chapter08　値コンストラクタの正当性](chapter08　値コンストラクタの正当性)
+	- [chapter08　IsFirstLimitedxxの正当性](chapter08　IsFirstLimitedxxの正当性)
 ___
 
 <br />
