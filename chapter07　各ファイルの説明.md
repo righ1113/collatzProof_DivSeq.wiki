@@ -1,5 +1,5 @@
 # image
-![画像](img/divSeq_allFiles2.jpg "全体像")  
+![画像](img/divSeq_allFiles3.jpg "全体像")  
 
 <br />
 <br />
@@ -13,9 +13,6 @@
 ・1回拡張star変換したものを、複数回拡張コラッツ操作すると、αに戻る  
 ```
 の証明である。Egisonを使っている。  
-
-## Checkmate.thy
-最終的な定理の参考証明である。Isabelleを使っている。  
 
 <br />
 <br />
