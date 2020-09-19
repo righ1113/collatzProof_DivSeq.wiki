@@ -53,10 +53,6 @@ No.|場合|拡張star変換|変換後|小さくなったか
 14|108t+111|FB[5,-1,-2] y=4x/9-13/3|48t+45|108t+111 > 48t+45
 ___
 
-`IsFirstLimitedxx`の正当性については、
-[chapter08](chapter08　IsFirstLimitedxxの正当性)
-を参照してください。  
-
 <br />
 <br />
 <br />
@@ -67,14 +63,7 @@ ___
 limitedDivSeq : (n : Nat) -> (FirstLimited . ProofColDivSeqBase.allDivSeq) n
 ```
 
-### 手での証明
-1. `∀n.First.Seq n -> ∀n.All.Seq n`と`∀n.All.Seq n -> ∀n.First.Seq n`より、`∀n.First.Seq n <-> ∀n.All.Seq n`が言える。  
-2. 外延的等価性により、`∀n.First.Seq n <-> ∀n.All.Seq n`から`First.Seq <-> All.Seq`(1)が言える。  
-3. `makeLimitedDivSeq`を(1)で書き換えて、`∀z.(First.Seq z -> First.Seq z) -> ∀n.First.Seq n`(2)が言える。  
-4. (2)に`\_->id`を渡して、最終的な定理`∀n.First.Seq n`を得る。  
-
-### Isabelleでの参考証明
-[Checkmate.thy](https://github.com/righ1113/collatzProof_DivSeq/blob/master/program3/Checkmate.thy)を参照してください。  
+定理6-1の十分条件を証明する。  
 
 <br />
 <br />
