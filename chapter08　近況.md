@@ -2,22 +2,22 @@
 <br />
 <br />
 <br />
-  
+
 最新の Idris の証明について説明します。  
 
-## 整礎帰納法やめた
-使わなくても良くなったので、やめました。  
+## First・All の名称変更
+First → Single 、 All → Exts に名称変更しました。  
 
-## all から first が得られる仕組み
-コンストラクタ `IsFirstLimitedxx` は、`all -> first` の形になっています。  
+## exts から single が得られる仕組み
+コンストラクタ `IsSingleLimitedxx` は、`exts -> single` の形になっています。  
 これの仕組みを例を使って説明します。  
 ```haskell
-allDivSeq Z = [[1, 4], [2, -4] `dsp` [3,2,3,4], [3, 0, -4] `dsp` [2,3,1,1,5,4], [4, -4] `dsp` [1,1,1,5,4], [1, -2] `dsp` [6], [3, -1, -2] `dsp` [1,1,2,1,4,1,3,1,2,3,4]] -- 6*<0>+3 = 3`
+allDivSeq Z = [[2, -4] `dsp` [3,2,3,4], [3, 0, -4] `dsp` [2,3,1,1,5,4], [4, -4] `dsp` [1,1,1,5,4], [1, -2] `dsp` [6], [3, -1, -2] `dsp` [1,1,2,1,4,1,3,1,2,3,4]] -- 6*<0>+3 = 3`
 ```
-`allDivSeq 0`(コラッツ値は3)では、コラッツ値3の他に、コラッツ値45, 81, 15, 21, 39 が格納されています。  
-ここで `first 3` とは、コラッツ値3 が 1 に辿り着くことを、`all 3` とはコラッツ値3, 45, 81, 15, 21, 39 が 1 に辿り着くことを意味します。  
-もし `all 3 = Limited All allDivSeq 0` が真ならば、`first 3` だけでなく `first 45` `first 81` `first 15` `first 21` `first 39` も真になります(格納されているので)。  
-この仕組みを背景に、`IsFirstLimitedxx` は定義されています。  
+`allDivSeq 0`(コラッツ値は3)では、コラッツ値45, 81, 15, 21, 39 が格納されています。  
+ここで `single 3` とは、コラッツ値3 が 1 に辿り着くことを、`exts 3` とはコラッツ値45, 81, 15, 21, 39 が 1 に辿り着くことを意味します。  
+もし `exts 3 = Limited Exts allDivSeq 0` が真ならば、 `single 45` `single 81` `single 15` `single 21` `single 39` も真になります(格納されているので)。  
+この仕組みを背景に、`IsSingleLimitedxx` は定義されています。  
 
 ## いつもの場合分け
 いつもの14パターンの場合分けをおこなっています。  
@@ -26,11 +26,15 @@ allDivSeq Z = [[1, 4], [2, -4] `dsp` [3,2,3,4], [3, 0, -4] `dsp` [2,3,1,1,5,4], 
 `Limited` の第二引数は `Stream` です。なのでこれの case split 時に、base case は必要ないです。  
 base case を証明する必要がないのでこれは、次の項目と合わせて、決め手級に効いています。  
 
-## n -> all n が手に入る
-再帰で `(makeLimitedDivSeq xs)` が使えます。これを `IsFtoA` に渡すと、なんと `n -> all n` が手に入ります。  
-あとは、好きな `k` を入れた `all k` を `IsFirstLimitedxx` に渡せば証明完了です。  
+## n -> single n -> exts n が手に入る
+相互再帰により、 `n -> single n -> exts n (singleToExts)` が手に入ります。  
+あとは、
+```haskell
+= IsSingleLimitedxx qs j $ singleToExts qs j $ rs j $ lteToLt' $ ltexx j
+```
+とすれば証明完了です。  
 
 <br />
 <br />
 <br />
-  
+
