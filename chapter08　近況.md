@@ -28,11 +28,31 @@ base case を証明する必要がないのでこれは、次の項目と合わ�
 
 ## n -> single n -> exts n が手に入る
 相互再帰により、 `n -> single n -> exts n (singleToExts)` が手に入ります。  
-あとは、
+あとは、  
 ```haskell
 = IsSingleLimitedxx qs j $ singleToExts qs j $ rs j $ lteToLt' $ ltexx j
 ```
 とすれば証明完了です。  
+
+## 蛇足
+以前は `divSeq x` を `allDivSeq x` に含めていました。  
+そのため、以下のようなコンストラクタを定義することができます。  
+```haskell
+  IsFirstLimited99 : (q : Stream Unit) -> (l : Nat)
+    -> Limited All q (ProofColDivSeqBase.allDivSeq l) l
+      -> Limited First (()::q) (ProofColDivSeqBase.allDivSeq l) l
+
+  IsFtoA : (q : Stream Unit) -> ((n : Nat) -> Limited First q (ProofColDivSeqBase.allDivSeq n) n)
+    -> ((k : Nat) -> Limited All q (ProofColDivSeqBase.allDivSeq k) k)
+```
+するとコラッツ予想が1行で証明できてしまいます。  
+```haskell
+makeLimitedDivSeq : (q : Stream Unit) -> (x : Nat) -> Limited First q (B.allDivSeq x) x
+makeLimitedDivSeq (()::qs) x = IsFirstLimited99 qs x $ IsFtoA qs (makeLimitedDivSeq qs) x
+```
+これは明らかにおかしいと思ったので、  
+`divSeq x` を `allDivSeq x` から削除して、  
+上2つのコンストラクタを定義できないようにしました。  
 
 <br />
 <br />
