@@ -25,6 +25,7 @@ allDivSeq Z = [[2, -4] `dsp` [3,2,3,4], [3, 0, -4] `dsp` [2,3,1,1,5,4], [4, -4] 
 ## Stream の base case は必要ない
 `Limited` の第二引数は `Stream` です。なのでこれの case split 時に、base case は必要ないです。  
 base case を証明する必要がないのでこれは、次の項目と合わせて、決め手級に効いています。  
+（そして `Limited` を `codata` にしています）  
 
 ## n -> single n -> exts n が手に入る
 相互再帰により、 `n -> single n -> exts n (singleToExts)` が手に入ります。  
