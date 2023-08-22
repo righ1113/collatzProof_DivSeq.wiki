@@ -28,7 +28,7 @@ makeLimitedDivSeq n firstToAll = wfInd {P=(\z=>(FirstLimited . allDivSeq) z)} {r
 3. `IsFirstLimitedxx`を使って述語と数を元に戻す。  
 
 ___
-（以下の表の`6t+3`を、ソースコードでは`n`としている）  
+（以下の表の`6x+3`の`x`を、ソースコードに渡している、72t+45=>6*(12t+7)+3）  
 |No.|場合|拡張star変換|変換後|小さくなったか|
 |:---|:---|:---|:---|:---|
 |　|_0 mod 9_||||
