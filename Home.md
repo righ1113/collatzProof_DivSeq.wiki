@@ -16,6 +16,7 @@
 - 第3部　Idrisによる証明の形式化
 	- [chapter07　各ファイルの説明](chapter07　各ファイルの説明)
 	- [chapter08　近況（ぼつ）](chapter08　近況（ぼつ）)
+	- [chapter09　Furutaの予想](chapter09　Furutaの予想)
 ___
 
 <br />
